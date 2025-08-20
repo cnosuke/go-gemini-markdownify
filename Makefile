@@ -11,7 +11,7 @@ GOFMT=$(GOCMD) fmt
 
 # Binary names
 BINARY_NAME=gemini-markdownify
-CLI_BINARY=cmd/$(BINARY_NAME)/$(BINARY_NAME)
+CLI_BINARY=bin/$(BINARY_NAME)
 
 # Build targets
 .PHONY: all build clean test cover lint fmt help install example
